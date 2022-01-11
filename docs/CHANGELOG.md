@@ -4,3 +4,4 @@
 - support dry-run mode
 - tidy build config
 - clean up network
+- tidy build config
