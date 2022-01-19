@@ -7,3 +7,4 @@
 - tidy build config
 - update parsing
 - tidy build config
+- correct diff preview
