@@ -5,3 +5,4 @@
 - tidy build config
 - clean up network
 - tidy build config
+- update parsing
