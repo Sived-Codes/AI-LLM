@@ -8,3 +8,4 @@
 - update parsing
 - tidy build config
 - correct diff preview
+- clean up network
