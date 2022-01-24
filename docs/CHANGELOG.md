@@ -9,3 +9,4 @@
 - tidy build config
 - correct diff preview
 - clean up network
+- correct export command
