@@ -12,3 +12,4 @@
 - correct export command
 - correct watch mode
 - correct caching
+- update storage
