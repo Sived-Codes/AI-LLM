@@ -11,3 +11,4 @@
 - clean up network
 - correct export command
 - correct watch mode
+- correct caching
