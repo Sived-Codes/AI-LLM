@@ -14,3 +14,4 @@
 - correct caching
 - update storage
 - correct retry logic
+- correct logging hooks
