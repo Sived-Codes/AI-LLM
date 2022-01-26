@@ -15,3 +15,4 @@
 - update storage
 - correct retry logic
 - correct logging hooks
+- implement cli options
