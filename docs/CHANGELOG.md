@@ -13,3 +13,4 @@
 - correct watch mode
 - correct caching
 - update storage
+- correct retry logic
