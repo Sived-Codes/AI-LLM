@@ -17,3 +17,4 @@
 - correct logging hooks
 - implement cli options
 - tidy build config
+- clean up network
