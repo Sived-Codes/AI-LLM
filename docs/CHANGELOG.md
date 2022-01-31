@@ -16,3 +16,4 @@
 - correct retry logic
 - correct logging hooks
 - implement cli options
+- tidy build config
