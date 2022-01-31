@@ -18,3 +18,4 @@
 - implement cli options
 - tidy build config
 - clean up network
+- correct schema validation
