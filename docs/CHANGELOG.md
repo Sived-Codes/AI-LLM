@@ -19,3 +19,4 @@
 - tidy build config
 - clean up network
 - correct schema validation
+- clean up runtime
