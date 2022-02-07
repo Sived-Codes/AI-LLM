@@ -20,3 +20,4 @@
 - clean up network
 - correct schema validation
 - clean up runtime
+- expose diff preview
