@@ -22,3 +22,4 @@
 - clean up runtime
 - expose diff preview
 - update parsing
+- tidy build config
