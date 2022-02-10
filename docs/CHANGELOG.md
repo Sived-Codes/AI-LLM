@@ -23,3 +23,4 @@
 - expose diff preview
 - update parsing
 - tidy build config
+- update storage
