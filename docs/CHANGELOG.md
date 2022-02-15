@@ -25,3 +25,4 @@
 - tidy build config
 - update storage
 - correct caching
+- clean up config
