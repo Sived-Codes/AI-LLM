@@ -26,3 +26,4 @@
 - update storage
 - correct caching
 - clean up config
+- tidy build config
