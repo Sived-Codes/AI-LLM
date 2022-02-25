@@ -28,3 +28,4 @@
 - clean up config
 - tidy build config
 - clean up cli/main
+- tidy build config
