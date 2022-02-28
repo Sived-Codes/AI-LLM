@@ -30,3 +30,4 @@
 - clean up cli/main
 - tidy build config
 - update io
+- tidy build config
