@@ -32,3 +32,4 @@
 - update io
 - tidy build config
 - tidy build config
+- correct export command
