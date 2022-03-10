@@ -34,3 +34,4 @@
 - tidy build config
 - correct export command
 - update storage
+- support logging hooks
