@@ -35,3 +35,4 @@
 - correct export command
 - update storage
 - support logging hooks
+- clean up config
