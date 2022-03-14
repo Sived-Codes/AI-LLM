@@ -36,3 +36,4 @@
 - update storage
 - support logging hooks
 - clean up config
+- clean up io
