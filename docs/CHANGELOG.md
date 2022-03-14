@@ -38,3 +38,4 @@
 - clean up config
 - clean up io
 - tidy build config
+- correct caching
