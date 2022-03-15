@@ -40,3 +40,4 @@
 - tidy build config
 - correct caching
 - tidy build config
+- enable watch mode
