@@ -39,3 +39,4 @@
 - clean up io
 - tidy build config
 - correct caching
+- tidy build config
