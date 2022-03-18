@@ -42,3 +42,4 @@
 - tidy build config
 - enable watch mode
 - clean up config
+- clean up api
