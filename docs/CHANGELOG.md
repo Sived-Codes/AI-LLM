@@ -41,3 +41,4 @@
 - correct caching
 - tidy build config
 - enable watch mode
+- clean up config
