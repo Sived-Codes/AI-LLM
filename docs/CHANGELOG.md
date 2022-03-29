@@ -43,3 +43,4 @@
 - enable watch mode
 - clean up config
 - clean up api
+- clean up config
