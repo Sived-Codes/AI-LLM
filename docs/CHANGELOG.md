@@ -44,3 +44,4 @@
 - clean up config
 - clean up api
 - clean up config
+- implement export command
