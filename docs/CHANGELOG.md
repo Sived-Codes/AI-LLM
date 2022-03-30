@@ -46,3 +46,4 @@
 - clean up config
 - implement export command
 - update parsing
+- update core
