@@ -45,3 +45,4 @@
 - clean up api
 - clean up config
 - implement export command
+- update parsing
