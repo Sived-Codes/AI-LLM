@@ -49,3 +49,4 @@
 - update core
 - clean up parsing
 - tidy build config
+- correct retry logic
