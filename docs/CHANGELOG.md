@@ -47,3 +47,4 @@
 - implement export command
 - update parsing
 - update core
+- clean up parsing
