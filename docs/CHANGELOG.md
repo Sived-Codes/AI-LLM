@@ -48,3 +48,4 @@
 - update parsing
 - update core
 - clean up parsing
+- tidy build config
