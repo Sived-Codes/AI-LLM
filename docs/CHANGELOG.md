@@ -50,3 +50,4 @@
 - clean up parsing
 - tidy build config
 - correct retry logic
+- support structured output
