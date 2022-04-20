@@ -51,3 +51,4 @@
 - tidy build config
 - correct retry logic
 - support structured output
+- tidy build config
