@@ -52,3 +52,4 @@
 - correct retry logic
 - support structured output
 - tidy build config
+- update core
