@@ -54,3 +54,4 @@
 - tidy build config
 - update core
 - update parsing
+- expose diff preview
