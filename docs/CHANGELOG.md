@@ -53,3 +53,4 @@
 - support structured output
 - tidy build config
 - update core
+- update parsing
