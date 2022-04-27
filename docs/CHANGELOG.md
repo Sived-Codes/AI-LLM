@@ -55,3 +55,4 @@
 - update core
 - update parsing
 - expose diff preview
+- update config
