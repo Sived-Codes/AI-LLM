@@ -56,3 +56,4 @@
 - update parsing
 - expose diff preview
 - update config
+- expose metric collection
