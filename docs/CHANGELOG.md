@@ -57,3 +57,4 @@
 - expose diff preview
 - update config
 - expose metric collection
+- clean up io
