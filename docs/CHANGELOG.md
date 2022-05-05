@@ -58,3 +58,4 @@
 - update config
 - expose metric collection
 - clean up io
+- correct status reporting
