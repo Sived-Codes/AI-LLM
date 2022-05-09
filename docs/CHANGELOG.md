@@ -59,3 +59,4 @@
 - expose metric collection
 - clean up io
 - correct status reporting
+- tidy build config
