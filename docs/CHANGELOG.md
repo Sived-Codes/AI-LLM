@@ -60,3 +60,4 @@
 - clean up io
 - correct status reporting
 - tidy build config
+- clean up runtime
