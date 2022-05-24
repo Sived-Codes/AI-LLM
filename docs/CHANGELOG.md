@@ -64,3 +64,4 @@
 - clean up internal/utils
 - support caching
 - clean up core
+- clean up network
