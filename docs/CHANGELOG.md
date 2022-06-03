@@ -65,3 +65,4 @@
 - support caching
 - clean up core
 - clean up network
+- clean up parsing
