@@ -67,3 +67,4 @@
 - clean up network
 - clean up parsing
 - update runtime
+- clean up cli/main
