@@ -68,3 +68,4 @@
 - clean up parsing
 - update runtime
 - clean up cli/main
+- clean up parsing
