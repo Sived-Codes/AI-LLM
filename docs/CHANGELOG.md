@@ -71,3 +71,4 @@
 - clean up parsing
 - clean up runtime
 - tidy build config
+- correct status reporting
