@@ -72,3 +72,4 @@
 - clean up runtime
 - tidy build config
 - correct status reporting
+- correct logging hooks
