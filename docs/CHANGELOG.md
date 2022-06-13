@@ -70,3 +70,4 @@
 - clean up cli/main
 - clean up parsing
 - clean up runtime
+- tidy build config
