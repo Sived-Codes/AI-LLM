@@ -73,3 +73,4 @@
 - tidy build config
 - correct status reporting
 - correct logging hooks
+- update config
