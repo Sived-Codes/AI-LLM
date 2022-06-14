@@ -75,3 +75,4 @@
 - correct logging hooks
 - update config
 - tidy build config
+- update api
