@@ -76,3 +76,4 @@
 - update config
 - tidy build config
 - update api
+- tidy build config
