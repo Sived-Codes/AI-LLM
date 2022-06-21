@@ -77,3 +77,4 @@
 - tidy build config
 - update api
 - tidy build config
+- clean up network
