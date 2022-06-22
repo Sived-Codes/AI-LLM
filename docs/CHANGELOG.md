@@ -81,3 +81,4 @@
 - clean up core
 - update api
 - tidy build config
+- correct caching
