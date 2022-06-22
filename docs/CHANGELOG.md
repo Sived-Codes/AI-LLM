@@ -80,3 +80,4 @@
 - clean up network
 - clean up core
 - update api
+- tidy build config
