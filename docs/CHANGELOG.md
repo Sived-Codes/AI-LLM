@@ -84,3 +84,4 @@
 - correct caching
 - clean up internal/utils
 - clean up parsing
+- enable retry logic
