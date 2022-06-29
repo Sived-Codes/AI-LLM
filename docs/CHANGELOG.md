@@ -83,3 +83,4 @@
 - tidy build config
 - correct caching
 - clean up internal/utils
+- clean up parsing
