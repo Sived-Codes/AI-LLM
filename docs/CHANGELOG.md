@@ -85,3 +85,4 @@
 - clean up internal/utils
 - clean up parsing
 - enable retry logic
+- tidy build config
