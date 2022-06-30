@@ -86,3 +86,4 @@
 - clean up parsing
 - enable retry logic
 - tidy build config
+- clean up network
