@@ -89,3 +89,4 @@
 - clean up network
 - clean up api
 - update runtime
+- clean up config
