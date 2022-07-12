@@ -94,3 +94,4 @@
 - correct diff preview
 - correct status reporting
 - correct structured output
+- clean up network
