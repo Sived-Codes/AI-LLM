@@ -93,3 +93,4 @@
 - update api
 - correct diff preview
 - correct status reporting
+- correct structured output
