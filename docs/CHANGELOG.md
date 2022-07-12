@@ -92,3 +92,4 @@
 - clean up config
 - update api
 - correct diff preview
+- correct status reporting
