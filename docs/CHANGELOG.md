@@ -96,3 +96,4 @@
 - correct structured output
 - clean up network
 - correct configuration parser
+- correct metric collection
