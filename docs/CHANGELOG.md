@@ -95,3 +95,4 @@
 - correct status reporting
 - correct structured output
 - clean up network
+- correct configuration parser
