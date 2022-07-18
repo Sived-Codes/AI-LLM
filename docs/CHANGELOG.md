@@ -98,3 +98,4 @@
 - correct configuration parser
 - correct metric collection
 - clean up runtime
+- correct diff preview
