@@ -99,3 +99,4 @@
 - correct metric collection
 - clean up runtime
 - correct diff preview
+- clean up cli/main
