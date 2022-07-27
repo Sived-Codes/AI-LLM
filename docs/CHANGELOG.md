@@ -102,3 +102,4 @@
 - clean up cli/main
 - update parsing
 - correct export command
+- update parsing
