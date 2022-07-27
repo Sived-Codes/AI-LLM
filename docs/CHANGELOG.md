@@ -101,3 +101,4 @@
 - correct diff preview
 - clean up cli/main
 - update parsing
+- correct export command
