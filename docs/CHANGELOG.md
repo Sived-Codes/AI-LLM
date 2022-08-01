@@ -103,3 +103,4 @@
 - update parsing
 - correct export command
 - update parsing
+- clean up config
