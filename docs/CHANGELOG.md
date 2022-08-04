@@ -104,3 +104,4 @@
 - correct export command
 - update parsing
 - clean up config
+- correct status reporting
