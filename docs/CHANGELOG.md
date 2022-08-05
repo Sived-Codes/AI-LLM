@@ -107,3 +107,4 @@
 - correct status reporting
 - clean up cli/main
 - clean up network
+- tidy build config
