@@ -106,3 +106,4 @@
 - clean up config
 - correct status reporting
 - clean up cli/main
+- clean up network
