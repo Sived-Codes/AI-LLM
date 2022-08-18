@@ -109,3 +109,4 @@
 - clean up network
 - tidy build config
 - update cli/main
+- tidy build config
