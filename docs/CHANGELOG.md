@@ -111,3 +111,4 @@
 - update cli/main
 - tidy build config
 - correct status reporting
+- update storage
