@@ -113,3 +113,4 @@
 - correct status reporting
 - update storage
 - add status reporting
+- implement batching
