@@ -115,3 +115,4 @@
 - add status reporting
 - implement batching
 - correct retry logic
+- update internal/utils
