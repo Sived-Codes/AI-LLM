@@ -114,3 +114,4 @@
 - update storage
 - add status reporting
 - implement batching
+- correct retry logic
