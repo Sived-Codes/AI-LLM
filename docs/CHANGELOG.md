@@ -116,3 +116,4 @@
 - implement batching
 - correct retry logic
 - update internal/utils
+- update io
