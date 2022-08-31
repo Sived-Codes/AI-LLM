@@ -117,3 +117,4 @@
 - correct retry logic
 - update internal/utils
 - update io
+- correct logging hooks
