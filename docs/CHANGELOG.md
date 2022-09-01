@@ -118,3 +118,4 @@
 - update internal/utils
 - update io
 - correct logging hooks
+- tidy build config
