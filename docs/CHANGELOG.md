@@ -119,3 +119,4 @@
 - update io
 - correct logging hooks
 - tidy build config
+- tidy build config
