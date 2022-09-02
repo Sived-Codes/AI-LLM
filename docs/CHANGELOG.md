@@ -120,3 +120,4 @@
 - correct logging hooks
 - tidy build config
 - tidy build config
+- correct batching
