@@ -121,3 +121,4 @@
 - tidy build config
 - tidy build config
 - correct batching
+- clean up storage
