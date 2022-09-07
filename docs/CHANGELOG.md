@@ -123,3 +123,4 @@
 - correct batching
 - clean up storage
 - tidy build config
+- clean up internal/utils
