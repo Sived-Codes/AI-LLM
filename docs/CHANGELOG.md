@@ -126,3 +126,4 @@
 - clean up internal/utils
 - update parsing
 - clean up parsing
+- correct cli options
