@@ -125,3 +125,4 @@
 - tidy build config
 - clean up internal/utils
 - update parsing
+- clean up parsing
