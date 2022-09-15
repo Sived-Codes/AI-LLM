@@ -127,3 +127,4 @@
 - update parsing
 - clean up parsing
 - correct cli options
+- tidy build config
