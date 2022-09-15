@@ -128,3 +128,4 @@
 - clean up parsing
 - correct cli options
 - tidy build config
+- update storage
