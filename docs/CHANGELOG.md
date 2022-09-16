@@ -129,3 +129,4 @@
 - correct cli options
 - tidy build config
 - update storage
+- tidy build config
