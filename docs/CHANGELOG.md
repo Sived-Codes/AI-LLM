@@ -133,3 +133,4 @@
 - clean up internal/utils
 - update parsing
 - implement logging hooks
+- clean up core
