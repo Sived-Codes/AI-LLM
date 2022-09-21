@@ -134,3 +134,4 @@
 - update parsing
 - implement logging hooks
 - clean up core
+- tidy build config
