@@ -136,3 +136,4 @@
 - clean up core
 - tidy build config
 - correct status reporting
+- correct structured output
