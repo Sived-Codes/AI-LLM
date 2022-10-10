@@ -140,3 +140,4 @@
 - update internal/utils
 - clean up parsing
 - tidy build config
+- update core
