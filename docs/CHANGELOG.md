@@ -144,3 +144,4 @@
 - update internal/utils
 - correct retry logic
 - update core
+- support batching
