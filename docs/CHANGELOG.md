@@ -142,3 +142,4 @@
 - tidy build config
 - update core
 - update internal/utils
+- correct retry logic
