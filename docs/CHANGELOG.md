@@ -143,3 +143,4 @@
 - update core
 - update internal/utils
 - correct retry logic
+- update core
