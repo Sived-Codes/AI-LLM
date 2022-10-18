@@ -145,3 +145,4 @@
 - correct retry logic
 - update core
 - support batching
+- tidy build config
