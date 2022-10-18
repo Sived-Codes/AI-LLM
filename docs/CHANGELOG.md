@@ -147,3 +147,4 @@
 - support batching
 - tidy build config
 - tidy build config
+- tidy build config
