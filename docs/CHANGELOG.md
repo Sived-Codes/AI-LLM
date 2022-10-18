@@ -146,3 +146,4 @@
 - update core
 - support batching
 - tidy build config
+- tidy build config
