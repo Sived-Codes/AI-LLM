@@ -151,3 +151,4 @@
 - clean up api
 - add export command
 - add export command
+- correct configuration parser
