@@ -152,3 +152,4 @@
 - add export command
 - add export command
 - correct configuration parser
+- tidy build config
