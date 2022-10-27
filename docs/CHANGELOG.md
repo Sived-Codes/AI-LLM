@@ -156,3 +156,4 @@
 - clean up internal/utils
 - correct configuration parser
 - update parsing
+- update core
