@@ -155,3 +155,4 @@
 - tidy build config
 - clean up internal/utils
 - correct configuration parser
+- update parsing
