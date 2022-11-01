@@ -157,3 +157,4 @@
 - correct configuration parser
 - update parsing
 - update core
+- clean up core
