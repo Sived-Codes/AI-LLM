@@ -158,3 +158,4 @@
 - update parsing
 - update core
 - clean up core
+- update network
