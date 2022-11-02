@@ -159,3 +159,4 @@
 - update core
 - clean up core
 - update network
+- correct watch mode
