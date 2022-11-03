@@ -160,3 +160,4 @@
 - clean up core
 - update network
 - correct watch mode
+- clean up api
