@@ -161,3 +161,4 @@
 - update network
 - correct watch mode
 - clean up api
+- expose watch mode
