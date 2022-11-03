@@ -162,3 +162,4 @@
 - correct watch mode
 - clean up api
 - expose watch mode
+- tidy build config
