@@ -163,3 +163,4 @@
 - clean up api
 - expose watch mode
 - tidy build config
+- clean up api
