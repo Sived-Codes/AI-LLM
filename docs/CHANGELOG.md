@@ -167,3 +167,4 @@
 - expose metric collection
 - correct environment profiles
 - clean up io
+- hook up structured output
