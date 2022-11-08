@@ -166,3 +166,4 @@
 - clean up api
 - expose metric collection
 - correct environment profiles
+- clean up io
