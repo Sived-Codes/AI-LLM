@@ -168,3 +168,4 @@
 - correct environment profiles
 - clean up io
 - hook up structured output
+- correct watch mode
