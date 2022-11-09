@@ -169,3 +169,4 @@
 - clean up io
 - hook up structured output
 - correct watch mode
+- correct metric collection
