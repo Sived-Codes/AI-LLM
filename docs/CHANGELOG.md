@@ -171,3 +171,4 @@
 - correct watch mode
 - correct metric collection
 - correct cli options
+- tidy build config
