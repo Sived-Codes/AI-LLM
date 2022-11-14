@@ -172,3 +172,4 @@
 - correct metric collection
 - correct cli options
 - tidy build config
+- clean up network
