@@ -170,3 +170,4 @@
 - hook up structured output
 - correct watch mode
 - correct metric collection
+- correct cli options
