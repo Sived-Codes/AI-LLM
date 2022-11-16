@@ -174,3 +174,4 @@
 - tidy build config
 - clean up network
 - update io
+- implement environment profiles
