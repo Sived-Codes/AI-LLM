@@ -176,3 +176,4 @@
 - update io
 - implement environment profiles
 - clean up runtime
+- correct cli options
