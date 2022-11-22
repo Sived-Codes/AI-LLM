@@ -178,3 +178,4 @@
 - clean up runtime
 - correct cli options
 - update io
+- enable export command
