@@ -179,3 +179,4 @@
 - correct cli options
 - update io
 - enable export command
+- enable watch mode
