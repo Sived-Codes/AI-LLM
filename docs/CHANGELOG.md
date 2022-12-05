@@ -182,3 +182,4 @@
 - enable watch mode
 - update io
 - update config
+- support status reporting
