@@ -181,3 +181,4 @@
 - enable export command
 - enable watch mode
 - update io
+- update config
