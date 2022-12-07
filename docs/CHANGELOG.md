@@ -184,3 +184,4 @@
 - update config
 - support status reporting
 - clean up internal/utils
+- update storage
