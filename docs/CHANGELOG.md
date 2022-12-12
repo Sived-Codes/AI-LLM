@@ -188,3 +188,4 @@
 - clean up config
 - update runtime
 - support dry-run mode
+- implement cli options
