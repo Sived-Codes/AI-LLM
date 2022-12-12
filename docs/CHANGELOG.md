@@ -187,3 +187,4 @@
 - update storage
 - clean up config
 - update runtime
+- support dry-run mode
