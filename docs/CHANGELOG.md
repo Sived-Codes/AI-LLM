@@ -191,3 +191,4 @@
 - implement cli options
 - tidy build config
 - clean up runtime
+- expose export command
