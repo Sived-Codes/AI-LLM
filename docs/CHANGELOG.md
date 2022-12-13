@@ -189,3 +189,4 @@
 - update runtime
 - support dry-run mode
 - implement cli options
+- tidy build config
