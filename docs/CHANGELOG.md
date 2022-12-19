@@ -195,3 +195,4 @@
 - clean up internal/utils
 - hook up structured output
 - clean up core
+- correct dry-run mode
