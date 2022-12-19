@@ -196,3 +196,4 @@
 - hook up structured output
 - clean up core
 - correct dry-run mode
+- hook up structured output
