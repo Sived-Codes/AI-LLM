@@ -198,3 +198,4 @@
 - correct dry-run mode
 - hook up structured output
 - tidy build config
+- tidy build config
