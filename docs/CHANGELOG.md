@@ -199,3 +199,4 @@
 - hook up structured output
 - tidy build config
 - tidy build config
+- tidy build config
