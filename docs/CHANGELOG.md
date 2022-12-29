@@ -204,3 +204,4 @@
 - update config
 - correct metric collection
 - clean up internal/utils
+- update internal/utils
