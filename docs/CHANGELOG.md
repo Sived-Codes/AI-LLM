@@ -206,3 +206,4 @@
 - clean up internal/utils
 - update internal/utils
 - support watch mode
+- correct batching
